@@ -4,12 +4,12 @@
 #   extensions/duckboost/docs/function_descriptions.csv
 # so the community “Added Functions” table is populated.
 #
-# duckboost 0.1.1 targets DuckDB 2.0.1 LTS. The catalog selects its own engine.
+# duckboost 0.2.0 targets DuckDB 2.0.1 LTS. The catalog selects its own engine.
 
 extension:
   name: duckboost
   description: SQL-native histogram GBDT in DuckDB with vendor dump import and plain-SQL export
-  version: 0.1.1
+  version: 0.2.0
   language: C++
   build: cmake
   license: MIT
@@ -20,8 +20,8 @@ extension:
 
 repo:
   github: JavOrraca/duckboost
-  # Peeled commit of the annotated v0.1.1 release tag.
-  ref: b0703a81cd335abbb7f232aa05faea402fe64be3
+  # Peeled commit of the annotated v0.2.0 release tag.
+  ref: 91332c4eae09a2b73cfb59e4565416103ce25c18
 
 docs:
   # Mirrors the Getting Started penguins first-model loop. Uses a public raw URL so the
@@ -69,6 +69,10 @@ docs:
 
     The [Getting Started](https://javorraca.github.io/duckboost/getting-started.html) page
     walks through the same Palmer penguins first model using the package CSV over HTTPS.
+
+    To try regression and classification with an agent, ask it to read
+    [AGENTS.md](https://javorraca.github.io/duckboost/AGENTS.md) and run the simulated delivery examples. Run
+    `SELECT duckboost_agent_guide();` after loading duckboost to read the guide offline.
 
     Default community binaries ship the native trainer plus dump import.
     Optional in-process XGBoost / LightGBM training requires rebuilding with
